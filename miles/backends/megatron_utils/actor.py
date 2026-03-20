@@ -180,7 +180,6 @@ class MegatronTrainRayActor(TrainRayActor):
 
         clear_memory(clear_host_memory=True)
         print_memory("before offload model")
-
         destroy_process_groups()
 
         torch_memory_saver.pause()
